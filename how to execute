@@ -1,0 +1,8 @@
+step by step guide to using the streamlit app
+first, make sure:
+you've run:
+uvicorn main:app --reload (in backend/)
+streamlit run app.py (in frontend/)
+Both are running properly
+
+1.
